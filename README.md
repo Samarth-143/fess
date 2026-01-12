@@ -49,4 +49,3 @@ A secure, cross-platform Flutter file storage app using Supabase.
 
 ---
 
-For more info, see the [Flutter documentation](https://docs.flutter.dev/) and [Supabase docs](https://supabase.com/docs).
